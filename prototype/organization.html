@@ -6,7 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Helsinki Runners - Community Finder</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
@@ -31,7 +33,10 @@
 
         <article
             style="background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
-            <div style="height: 300px; background-color: #2A9D8F; width: 100%;"></div>
+            <div style="height: 300px; width: 100%; overflow: hidden;">
+                <img src="images/sports.png" alt="Helsinki Runners"
+                    style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
 
             <div style="padding: 24px;">
                 <div
@@ -62,8 +67,11 @@
                     <h3>Upcoming Events</h3>
                     <div class="grid" style="grid-template-columns: 1fr; margin-top: 16px;">
                         <a href="event.html" class="card"
-                            style="text-decoration: none; color: inherit; display: flex; align-items: center;">
-                            <div style="width: 100px; height: 100px; background-color: #E76F51; flex-shrink: 0;"></div>
+                            style="text-decoration: none; color: inherit; display: flex; align-items: center; flex-direction: row;">
+                            <div style="width: 100px; height: 100px; flex-shrink: 0; overflow: hidden;">
+                                <img src="images/event.png" alt="Event"
+                                    style="width: 100%; height: 100%; object-fit: cover;">
+                            </div>
                             <div style="padding: 16px;">
                                 <h4 style="margin-bottom: 4px;">Sunday Morning Run</h4>
                                 <p style="font-size: 0.9rem; color: #666;">Dec 18, 2024 • Töölönlahti</p>
