@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Communities - Community Finder</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">CommunityFinder</a>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html" data-i18n="nav-home">Home</a>
+                <a href="categories.html" data-i18n="nav-categories" style="color: var(--primary-color);">Find
+                    Communities</a>
+                <a href="networking.html" data-i18n="nav-networking">What is Networking?</a>
+                <button class="lang-switch" id="lang-btn" onclick="toggleLanguage()">FI</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 style="margin-top: 24px; margin-bottom: 24px;">Find Communities & Events</h1>
+
+        <div class="filters">
+            <div class="filter-group">
+                <button class="filter-btn active" data-filter="all" onclick="filterItems('all')">All</button>
+                <button class="filter-btn" data-filter="sports" onclick="filterItems('sports')">Sports</button>
+                <button class="filter-btn" data-filter="tech" onclick="filterItems('tech')">Tech</button>
+                <button class="filter-btn" data-filter="culture" onclick="filterItems('culture')">Culture</button>
+                <button class="filter-btn" data-filter="event" onclick="filterItems('event')">Events</button>
+            </div>
+        </div>
+
+        <div class="grid">
+            <!-- Organization 1 -->
+            <a href="organization.html" class="card filter-item" data-category="sports"
+                style="text-decoration: none; color: inherit;">
+                <div class="card-img" style="background-color: #2A9D8F;"></div>
+                <div class="card-content">
+                    <div class="card-meta"><span class="tag">Community</span> <span class="tag">Sports</span></div>
+                    <h3 class="card-title">Helsinki Runners</h3>
+                    <p>A community for running enthusiasts of all levels.</p>
+                </div>
+            </a>
+
+            <!-- Event 1 -->
+            <a href="event.html" class="card filter-item" data-category="event"
+                style="text-decoration: none; color: inherit;">
+                <div class="card-img" style="background-color: #E76F51;"></div>
+                <div class="card-content">
+                    <div class="card-meta"><span class="tag" style="background: #ffe0e0;">Event</span> <span
+                            class="tag">Networking</span></div>
+                    <h3 class="card-title">Tech Meetup 2024</h3>
+                    <p>Dec 15, 2024 • Helsinki Central Library Oodi</p>
+                </div>
+            </a>
+
+            <!-- Organization 2 -->
+            <a href="organization.html" class="card filter-item" data-category="tech"
+                style="text-decoration: none; color: inherit;">
+                <div class="card-img" style="background-color: #264653;"></div>
+                <div class="card-content">
+                    <div class="card-meta"><span class="tag">Community</span> <span class="tag">Tech</span></div>
+                    <h3 class="card-title">Code & Coffee</h3>
+                    <p>Weekly casual coding sessions.</p>
+                </div>
+            </a>
+
+            <!-- Organization 3 -->
+            <a href="organization.html" class="card filter-item" data-category="culture"
+                style="text-decoration: none; color: inherit;">
+                <div class="card-img" style="background-color: #E9C46A;"></div>
+                <div class="card-content">
+                    <div class="card-meta"><span class="tag">Community</span> <span class="tag">Art</span></div>
+                    <h3 class="card-title">Urban Sketchers</h3>
+                    <p>Draw the city together.</p>
+                </div>
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        <p data-i18n="footer-text">© 2024 Community Finder. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
